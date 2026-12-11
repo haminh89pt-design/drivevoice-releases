@@ -1,13 +1,13 @@
 {
-  "versionName": "8.18",
-  "versionCode": 97,
-  "apkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.18/DriveVoice-v8.18.apk",
-  "apkSizeBytes": 72395206,
-  "sha256": "fb97d78f5a53aee98e4e1df770ba038b3b9657e133fb9e889c4d2e6ccd5f7669",
-  "liteApkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.18/DriveVoice-v8.18_lite.apk",
-  "liteApkSizeBytes": 16750117,
-  "liteSha256": "e5429b48d29095c2975fc5f4ce7668f5b7c2f69a5f9cd499632e7f3760ada9de",
+  "versionName": "8.19",
+  "versionCode": 98,
+  "apkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.19/DriveVoice-v8.19.apk",
+  "apkSizeBytes": 72415802,
+  "sha256": "2bc185ac36031d289d425c653fde298105f0f099530ea0afea2b834c4778ea06",
+  "liteApkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.19/DriveVoice-v8.19_lite.apk",
+  "liteApkSizeBytes": 16766501,
+  "liteSha256": "c2da42b2c69f00cde72e36fc10a54b7f65f7c40aec6088e3ac5b830309df0cc1",
   "requiredModelBundleVersion": "sherpa-v7-2026-02-09",
-  "notes": "Bật và gỡ treo Trợ năng 1 chạm qua quyền WRITE_SECURE_SETTINGS (cấp 1 lần bằng ADB), giữ nguyên mọi dịch vụ Trợ năng khác và tự mở Cài đặt nếu máy chưa cấp quyền. Thêm tiện ích bấm giữ nút trong Cài đặt để sao chép nhanh lệnh ADB.",
-  "htmlUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/tag/v8.18"
+  "notes": "perf(update): tải cập nhật đa luồng chống nghẽn đoạn cuối (v8.19)",
+  "htmlUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/tag/v8.19"
 }
