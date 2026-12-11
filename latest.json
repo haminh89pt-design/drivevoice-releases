@@ -1,0 +1,13 @@
+{
+  "versionName": "8.17",
+  "versionCode": 96,
+  "apkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.17/DriveVoice-v8.17.apk",
+  "apkSizeBytes": 72389462,
+  "sha256": "60880a0258d07a6c5297738cc9d577e7d4649413742014a94ebf33706b7d3666",
+  "liteApkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.17/DriveVoice-v8.17_lite.apk",
+  "liteApkSizeBytes": 16741925,
+  "liteSha256": "8a53977e45c7e7cb998bc3f6a7b6697b81a0ec11cf12d09b60645d312ea6469a",
+  "requiredModelBundleVersion": "sherpa-v7-2026-02-09",
+  "notes": "Từ v8.17, APK được build tự động trên GitHub và hỗ trợ gói cập nhật nhanh Lite (~17,4 MB, giảm 76%) qua CDN.",
+  "htmlUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/tag/v8.17"
+}
