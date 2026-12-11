@@ -1,13 +1,13 @@
 {
-  "versionName": "8.20",
-  "versionCode": 99,
-  "apkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.20/DriveVoice-v8.20.apk",
-  "apkSizeBytes": 72416549,
-  "sha256": "e371a51f19e5d932babf836887c053dffd0e2b93a51177f87a8f79a347f1eed7",
-  "liteApkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.20/DriveVoice-v8.20_lite.apk",
-  "liteApkSizeBytes": 16770597,
-  "liteSha256": "7a812f9d808c0f59103e0bb4fda8c863362479e082d05dc838cba8f4691f14e6",
+  "versionName": "8.21",
+  "versionCode": 100,
+  "apkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.21/DriveVoice-v8.21.apk",
+  "apkSizeBytes": 72466562,
+  "sha256": "c237b0e0758fe6cf56e2cb9a199881de60b588b38bb4650f54b14e9d4b7dfeaf",
+  "liteApkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.21/DriveVoice-v8.21_lite.apk",
+  "liteApkSizeBytes": 16811557,
+  "liteSha256": "283be8b01eafd70e6fa1396d837537554956bb90c7916ab0c071b75380cbec40",
   "requiredModelBundleVersion": "sherpa-v7-2026-02-09",
-  "notes": "Tối ưu tốc độ cập nhật qua Cloudflare Worker proxy, tự động dự phòng về GitHub khi cần.",
-  "htmlUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/tag/v8.20"
+  "notes": "DriveVoice v8.21: Tự gỡ treo & bật tạm Trợ năng theo nhu cầu (tránh đụng VNeID/Ngân hàng), phát nhạc rảnh tay đúng app nhạc, nhắc việc giọng nói 100% offline bền vững qua AlarmManager, hỏi nhanh giờ/pin/vị trí & đặt mức âm lượng % offline.",
+  "htmlUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/tag/v8.21"
 }
