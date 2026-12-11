@@ -1,13 +1,13 @@
 {
-  "versionName": "8.17",
-  "versionCode": 96,
-  "apkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.17/DriveVoice-v8.17.apk",
-  "apkSizeBytes": 72389462,
-  "sha256": "60880a0258d07a6c5297738cc9d577e7d4649413742014a94ebf33706b7d3666",
-  "liteApkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.17/DriveVoice-v8.17_lite.apk",
-  "liteApkSizeBytes": 16741925,
-  "liteSha256": "8a53977e45c7e7cb998bc3f6a7b6697b81a0ec11cf12d09b60645d312ea6469a",
+  "versionName": "8.18",
+  "versionCode": 97,
+  "apkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.18/DriveVoice-v8.18.apk",
+  "apkSizeBytes": 72395206,
+  "sha256": "fb97d78f5a53aee98e4e1df770ba038b3b9657e133fb9e889c4d2e6ccd5f7669",
+  "liteApkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.18/DriveVoice-v8.18_lite.apk",
+  "liteApkSizeBytes": 16750117,
+  "liteSha256": "e5429b48d29095c2975fc5f4ce7668f5b7c2f69a5f9cd499632e7f3760ada9de",
   "requiredModelBundleVersion": "sherpa-v7-2026-02-09",
-  "notes": "Từ v8.17, APK được build tự động trên GitHub và hỗ trợ gói cập nhật nhanh Lite (~17,4 MB, giảm 76%) qua CDN.",
-  "htmlUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/tag/v8.17"
+  "notes": "Bật và gỡ treo Trợ năng 1 chạm qua quyền WRITE_SECURE_SETTINGS (cấp 1 lần bằng ADB), giữ nguyên mọi dịch vụ Trợ năng khác và tự mở Cài đặt nếu máy chưa cấp quyền. Thêm tiện ích bấm giữ nút trong Cài đặt để sao chép nhanh lệnh ADB.",
+  "htmlUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/tag/v8.18"
 }
