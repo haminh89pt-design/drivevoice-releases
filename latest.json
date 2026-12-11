@@ -1,13 +1,13 @@
 {
-  "versionName": "8.19",
-  "versionCode": 98,
-  "apkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.19/DriveVoice-v8.19.apk",
-  "apkSizeBytes": 72415802,
-  "sha256": "2bc185ac36031d289d425c653fde298105f0f099530ea0afea2b834c4778ea06",
-  "liteApkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.19/DriveVoice-v8.19_lite.apk",
-  "liteApkSizeBytes": 16766501,
-  "liteSha256": "c2da42b2c69f00cde72e36fc10a54b7f65f7c40aec6088e3ac5b830309df0cc1",
+  "versionName": "8.20",
+  "versionCode": 99,
+  "apkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.20/DriveVoice-v8.20.apk",
+  "apkSizeBytes": 72416549,
+  "sha256": "e371a51f19e5d932babf836887c053dffd0e2b93a51177f87a8f79a347f1eed7",
+  "liteApkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.20/DriveVoice-v8.20_lite.apk",
+  "liteApkSizeBytes": 16770597,
+  "liteSha256": "7a812f9d808c0f59103e0bb4fda8c863362479e082d05dc838cba8f4691f14e6",
   "requiredModelBundleVersion": "sherpa-v7-2026-02-09",
-  "notes": "perf(update): tải cập nhật đa luồng chống nghẽn đoạn cuối (v8.19)",
-  "htmlUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/tag/v8.19"
+  "notes": "Tối ưu tốc độ cập nhật qua Cloudflare Worker proxy, tự động dự phòng về GitHub khi cần.",
+  "htmlUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/tag/v8.20"
 }
