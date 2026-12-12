@@ -1,13 +1,13 @@
 {
-  "versionName": "8.23",
-  "versionCode": 102,
-  "apkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.23/DriveVoice-v8.23.apk",
-  "apkSizeBytes": 72472074,
-  "sha256": "b76d54f3b7724093abf78f296b248fc730fa76fdc830f014ac728479f2565c34",
-  "liteApkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.23/DriveVoice-v8.23_lite.apk",
-  "liteApkSizeBytes": 16819749,
-  "liteSha256": "bbccc788555feda858f6a6231459614f6b4d05045730e3fb6e662cadfc456999",
+  "versionName": "8.24",
+  "versionCode": 103,
+  "apkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.24/DriveVoice-v8.24.apk",
+  "apkSizeBytes": 72475613,
+  "sha256": "ad3d491b04ed3729d739936980135ec179eed93d83fba5dfc004c857a4ff3b6f",
+  "liteApkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.24/DriveVoice-v8.24_lite.apk",
+  "liteApkSizeBytes": 16823845,
+  "liteSha256": "0c339c6bc56ecda8bf5e7cee3a67d824a0bd9072215d2e025dd3126934c24f35",
   "requiredModelBundleVersion": "sherpa-v7-2026-02-09",
-  "notes": "DriveVoice 8.23 giữ ngữ cảnh gọi điện và Zalo, giảm hỏi lại khi tìm đường, sửa báo lỗi cuộc gọi",
-  "htmlUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/tag/v8.23"
+  "notes": "DriveVoice 8.24 tăng tốc tra danh bạ, giảm chờ sau lệnh rõ, rút gọn phản hồi chỉ đường và sửa cảnh báo nhật ký",
+  "htmlUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/tag/v8.24"
 }
