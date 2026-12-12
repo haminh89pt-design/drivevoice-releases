@@ -1,13 +1,13 @@
 {
-  "versionName": "8.24",
-  "versionCode": 103,
-  "apkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.24/DriveVoice-v8.24.apk",
-  "apkSizeBytes": 72475613,
-  "sha256": "ad3d491b04ed3729d739936980135ec179eed93d83fba5dfc004c857a4ff3b6f",
-  "liteApkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.24/DriveVoice-v8.24_lite.apk",
-  "liteApkSizeBytes": 16823845,
-  "liteSha256": "0c339c6bc56ecda8bf5e7cee3a67d824a0bd9072215d2e025dd3126934c24f35",
+  "versionName": "8.25",
+  "versionCode": 104,
+  "apkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.25/DriveVoice-v8.25.apk",
+  "apkSizeBytes": 72480437,
+  "sha256": "39a7a6b95a13dc22c2238eb37b03524f058711f32e2888369c3f9b97b5a7558d",
+  "liteApkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.25/DriveVoice-v8.25_lite.apk",
+  "liteApkSizeBytes": 16827941,
+  "liteSha256": "69e175dc76d992f3658e63ca0657fd065ea45b7da41773a3470d9a47d7735905",
   "requiredModelBundleVersion": "sherpa-v7-2026-02-09",
-  "notes": "DriveVoice 8.24 tăng tốc tra danh bạ, giảm chờ sau lệnh rõ, rút gọn phản hồi chỉ đường và sửa cảnh báo nhật ký",
-  "htmlUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/tag/v8.24"
+  "notes": "DriveVoice 8.25 cải thiện nhận giọng nhỏ, giữ đầu câu sau lời đáp, nghe lại từ khóa và lệnh ngắn, kiểm tra lại giọng và bổ sung nhật ký",
+  "htmlUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/tag/v8.25"
 }
