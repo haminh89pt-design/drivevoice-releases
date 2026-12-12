@@ -1,13 +1,13 @@
 {
-  "versionName": "8.22",
-  "versionCode": 101,
-  "apkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.22/DriveVoice-v8.22.apk",
-  "apkSizeBytes": 72467203,
-  "sha256": "2627ff09854e8ca344ef205598be3a37b4f87ac62034733e9fdba0d999cf8ce8",
-  "liteApkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.22/DriveVoice-v8.22_lite.apk",
-  "liteApkSizeBytes": 16815653,
-  "liteSha256": "ed018c7f47b48a04050803decf3eeb5bb050e33a7ae92beffb577a7dae1dde29",
+  "versionName": "8.23",
+  "versionCode": 102,
+  "apkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.23/DriveVoice-v8.23.apk",
+  "apkSizeBytes": 72472074,
+  "sha256": "b76d54f3b7724093abf78f296b248fc730fa76fdc830f014ac728479f2565c34",
+  "liteApkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.23/DriveVoice-v8.23_lite.apk",
+  "liteApkSizeBytes": 16819749,
+  "liteSha256": "bbccc788555feda858f6a6231459614f6b4d05045730e3fb6e662cadfc456999",
   "requiredModelBundleVersion": "sherpa-v7-2026-02-09",
-  "notes": "fix(call-confirm): sua loi 'goi lien' cuop sang goi Lien, nhan 'gon' va cuu STT mang khi xac nhan chua ro (v8.22)",
-  "htmlUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/tag/v8.22"
+  "notes": "DriveVoice 8.23 giữ ngữ cảnh gọi điện và Zalo, giảm hỏi lại khi tìm đường, sửa báo lỗi cuộc gọi",
+  "htmlUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/tag/v8.23"
 }
