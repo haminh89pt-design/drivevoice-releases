@@ -1,13 +1,13 @@
 {
-  "versionName": "8.21",
-  "versionCode": 100,
-  "apkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.21/DriveVoice-v8.21.apk",
-  "apkSizeBytes": 72466562,
-  "sha256": "c237b0e0758fe6cf56e2cb9a199881de60b588b38bb4650f54b14e9d4b7dfeaf",
-  "liteApkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.21/DriveVoice-v8.21_lite.apk",
-  "liteApkSizeBytes": 16811557,
-  "liteSha256": "283be8b01eafd70e6fa1396d837537554956bb90c7916ab0c071b75380cbec40",
+  "versionName": "8.22",
+  "versionCode": 101,
+  "apkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.22/DriveVoice-v8.22.apk",
+  "apkSizeBytes": 72467203,
+  "sha256": "2627ff09854e8ca344ef205598be3a37b4f87ac62034733e9fdba0d999cf8ce8",
+  "liteApkUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/download/v8.22/DriveVoice-v8.22_lite.apk",
+  "liteApkSizeBytes": 16815653,
+  "liteSha256": "ed018c7f47b48a04050803decf3eeb5bb050e33a7ae92beffb577a7dae1dde29",
   "requiredModelBundleVersion": "sherpa-v7-2026-02-09",
-  "notes": "DriveVoice v8.21: Tự gỡ treo & bật tạm Trợ năng theo nhu cầu (tránh đụng VNeID/Ngân hàng), phát nhạc rảnh tay đúng app nhạc, nhắc việc giọng nói 100% offline bền vững qua AlarmManager, hỏi nhanh giờ/pin/vị trí & đặt mức âm lượng % offline.",
-  "htmlUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/tag/v8.21"
+  "notes": "fix(call-confirm): sua loi 'goi lien' cuop sang goi Lien, nhan 'gon' va cuu STT mang khi xac nhan chua ro (v8.22)",
+  "htmlUrl": "https://github.com/haminh89pt-design/drivevoice-releases/releases/tag/v8.22"
 }
